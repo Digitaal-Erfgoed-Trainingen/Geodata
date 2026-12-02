@@ -133,6 +133,8 @@ De Domtoren in Utrecht ligt ongeveer op:
 2. Wat gaat er mis als iemand de RD-coördinaten aanlevert zonder te vermelden
    welk CRS is gebruikt, en de ontvanger ervan uitgaat dat het WGS84 is?
 
+Hint: Voer beide coördinaten eens in op bijvoorbeeld [OpenStreetMap](https://www.openstreetmap.org) of [Google Maps](https://www.google.com/maps).
+
 :::: solution
 
 1. Beide stelsels hebben een ander nulpunt en een andere eenheid. WGS84 werkt

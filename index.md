@@ -12,12 +12,43 @@ kunt doen.
 
 ## Geodata
 
-Bijna alle erfgoed heeft een plek: een monument staat ergens, een vondst is
-ergens gedaan, een historisch landschap ligt ergens. Door die plek vast te
+Bijna alle erfgoed heeft een plek. Neem het historisch glas uit de eerdere
+modules: een glas-in-loodraam in een monumentale kerk zit altijd in een
+gebouw, en dat gebouw staat ergens. Hetzelfde geldt voor een monument of een
+archeologische vondst. Door die plek vast te
 leggen als geodata kun je erfgoedgegevens op een kaart tonen, combineren met
-andere bronnen en analyseren op basis van ligging. Welke monumenten liggen in
-een beschermd stadsgezicht? Welke vindplaatsen liggen binnen 100 meter van een
-geplande weg? Dat soort vragen kun je alleen beantwoorden met geodata.
+andere bronnen en analyseren op basis van ligging. Welke gebouwen met
+historisch glas zijn een rijksmonument? Welke liggen binnen een beschermd
+stadsgezicht? Dat soort vragen kun je alleen beantwoorden met geodata.
+
+## Afbeeldingen: welke locatie bedoel je?
+
+Bij het documenteren van glas worden vaak foto's gemaakt. In de module
+[*Dataorganisatie in spreadsheets voor bouwhistorie*](https://digitaal-erfgoed-trainingen.github.io/Dataorganisatie_spreadsheets_bouwhistorie/)
+heb je gezien dat het belangrijk is om een duidelijk onderscheid te maken
+tussen eigenschappen van de afbeelding en eigenschappen van het afgebeelde
+object. Bij de locatie is dat lastig, want een
+foto heeft er vaak twee:
+
+- de **locatie van het object**: het gebouw waarin het raam zit;
+- de **locatie van de fotograaf**: het standpunt van waaruit de foto is
+  gemaakt. Veel camera's en telefoons slaan die automatisch op in de
+  bestandsgegevens.
+
+Een foto van een kerkraam die vanaf de overkant van de straat is genomen, heeft
+dus eigenlijk twee verschillende coördinaten. Leg je maar een locatie vast, vermeld dan altijd
+welke van de twee je bedoelt.
+
+Bij een museumobject, zoals een schilderij, kan het nog ingewikkelder worden.
+Zo'n werk is op een bepaalde plek gemaakt, heeft in de loop der tijd op
+verschillende plekken gehangen en bevindt zich nu in een museum of depot. Hetzelfde geldt voor archeologische
+vondsten, zoals die op
+[Portable Antiquities of the Netherlands (PAN)](https://portable-antiquities.nl/pan/#/public):
+een munt of mantelspeld is ergens gemaakt, ergens verloren en eeuwen later
+gevonden, en ligt nu bij de vinder of in een museum. Voor onderzoek is vooral
+de vindplaats waardevol. Eén object kan dus meerdere locaties hebben, elk met
+een eigen betekenis en vaak ook een eigen periode. Leg daarom niet alleen vast *waar*, maar ook *wat* die locatie betekent en
+*wanneer* die gold.
 
 De module bestaat uit drie lessen:
 
@@ -53,9 +84,11 @@ Na afloop van deze module kan de deelnemer:
 **Voorkennis**
 
 Voor deze module is geen specifieke voorkennis vereist. Het helpt wel als je de
-eerdere modules over dataorganisatie in spreadsheets en de
-datakwaliteitsrichtlijnen van de RCE hebt gevolgd, omdat deze module daarop
-voortbouwt.
+eerdere modules hebt gevolgd, omdat deze module daarop voortbouwt:
+
+* [*Dataorganisatie in spreadsheets voor bouwhistorie*](https://digitaal-erfgoed-trainingen.github.io/Dataorganisatie_spreadsheets_bouwhistorie/)
+* [*Relationeel model en database-gebruik voor bouwhistorie data*](https://digitaal-erfgoed-trainingen.github.io/Relationele_database_bouwhistorie/)
+* [*Datakwaliteitsrichtlijnen RCE*](https://digitaal-erfgoed-trainingen.github.io/datakwaliteitrichtlijnen_RCE/)
 
 Volg om te beginnen de instructies [hieronder](learners/setup.md).
 

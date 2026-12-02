@@ -82,8 +82,28 @@ met een schuifbalk wisselen tussen kaarten uit verschillende jaren.
    juist hetzelfde gebleven?
 3. Zoom verder in en uit en wissel opnieuw van jaartal. Wat valt je op aan de
    ligging van wegen, waterlopen en gebouwen ten opzichte van elkaar?
+4. Klik op een weg, een gebouw of een plaatsnaam op de kaart. Krijg je
+   informatie over dat object, zoals de naam van de weg of het type gebouw?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::: callout
+
+## Een raster weet niet wat het laat zien
+
+Op een gescande kaart *zie* jij een weg, een kerk of een plaatsnaam, maar de
+data zelf bestaat alleen uit gekleurde pixels. Een pixel weet niet dat hij bij
+een weg hoort of dat hij onderdeel is van het woord 'Utrecht'. Je kunt een
+raster daarom geen vragen stellen zoals 'hoe heet deze weg?' of 'toon alle
+kerken op deze kaart'.
+
+Wil je dat wel kunnen, dan moet iemand de wegen, gebouwen en namen eerst
+overtekenen als losse objecten met eigenschappen. Dat is **vectordata**, en
+daarover gaat de les *Vectordata*. Kun je in een viewer toch op een plaatsnaam
+zoeken, dan komt dat antwoord uit zo'n aparte dataset, niet uit de gescande
+kaart.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
 
 :::::::::::::::::::::::::::::::::::::::::  challenge
 
@@ -128,6 +148,7 @@ leggen met andere data en er niet op meten.
 - De resolutie (de celgrootte in werkelijkheid) bepaalt hoeveel detail een raster bevat.
 - In het erfgoeddomein wordt rasterdata vooral gebruikt voor historische kaarten, luchtfoto's en hoogtekaarten.
 - Een raster als geodata is meer dan een plaatje: dankzij het CRS blijft een locatie op dezelfde plek bij in- en uitzoomen en bij het wisselen tussen kaarten uit verschillende jaren.
+- Een raster bevat alleen waarden per cel: je kunt geen wegen, gebouwen of plaatsnamen aanklikken of opvragen. Daarvoor heb je vectordata nodig.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 

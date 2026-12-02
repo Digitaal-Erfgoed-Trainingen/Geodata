@@ -93,8 +93,7 @@ Daarnaast bestaan er *multi*-varianten (`MULTIPOINT`, `MULTILINESTRING`,
 bijvoorbeeld een buitenplaats met meerdere percelen.
 
 Merk op dat het eerste en laatste punt van een polygoon gelijk zijn: het vlak
-moet **gesloten** zijn. Dat is een van de eisen uit de dimensie *ruimtelijke
-geometrische correctheid* van de RCE-richtlijnen.
+moet **gesloten** zijn.
 
 ### Bestandsformaten
 
